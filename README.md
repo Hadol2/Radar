@@ -1,5 +1,13 @@
 # RFP Radar
 
+> Live demo: https://radar-neon.vercel.app
+> Planned: add xAI Grok as a third LLM provider in `src/lib/llm/client.ts`.
+
+![RFP Radar landing](docs/radar-screenshot.png)
+
+
+
+
 Paste or upload any RFP and get instant AI analysis across four tabs:
 
 | Tab | Output |
